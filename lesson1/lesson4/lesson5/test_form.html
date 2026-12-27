@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Registration</h1>
+        <p>Fill in your information below</p>
+
+        <form id="registrationForm">
+
+            <!-- Full Name -->
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <!-- Email -->
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <!-- Password -->
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter password" required>
+
+            <button type="button" id="togglePassword">
+                Show Password
+            </button>
+
+            <!-- Age -->
+            <label for="age">Age</label>
+            <input type="number" id="age" min="1" max="120" required>
+
+            <!-- Gender -->
+            <label>Gender</label>
+
+            <div class="gender">
+                <label>
+                    <input type="radio" name="gender"
+                           value="Male" required>
+                    Male
+                </label>
+
+                <label>
+                    <input type="radio" name="gender"
+                           value="Female">
+                    Female
+                </label>
+            </div>
+
+            <!-- Country -->
+            <label for="country">Choose Your Country</label>
+
+            <select id="country" required>
+
+                <option value="">Select Country</option>
+
+                <optgroup label="Arabic Countries">
+                    <option value="Lebanon">Lebanon</option>
+                    <option value="Syria">Syria</option>
+                    <option value="Iraq">Iraq</option>
+                    <option value="Sudan">Sudan</option>
+                </optgroup>
+
+                <optgroup label="Non-Arabic Countries">
+                    <option value="Turkey">Turkey</option>
+                    <option value="Germany">Germany</option>
+                </optgroup>
+
+            </select>
+
+            <!-- Birth Date -->
+            <label for="birthdate">Birth Date</label>
+            <input type="date" id="birthdate" required>
+
+            <!-- Favorite Color -->
+            <label for="color">Favorite Color</label>
+            <input type="color" id="color">
+
+            <!-- Terms -->
+            <div class="terms">
+                <label>
+                    <input type="checkbox" id="terms" required>
+                    I agree to the terms and conditions
+                </label>
+            </div>
+
+            <!-- Submit -->
+            <button type="submit" class="submit-btn">
+                Register
+            </button>
+
+            <p id="message" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

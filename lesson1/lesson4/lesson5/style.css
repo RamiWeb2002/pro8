@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+    padding: 30px 15px;
+}
+
+.container {
+    background: white;
+    max-width: 450px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+p {
+    text-align: center;
+    color: #666;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input:not([type="radio"]):not([type="checkbox"]),
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #667eea;
+}
+
+.gender {
+    display: flex;
+    gap: 25px;
+}
+
+.gender label {
+    font-weight: normal;
+}
+
+.terms {
+    margin-top: 20px;
+}
+
+.terms label {
+    font-weight: normal;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+}
+
+#togglePassword {
+    margin-top: 10px;
+    padding: 8px;
+    background: #eee;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background: #667eea;
+    color: white;
+    font-size: 16px;
+}
+
+.submit-btn:hover {
+    background: #4c5fd5;
+}
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+}
